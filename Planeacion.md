@@ -10,4 +10,6 @@
 **Cronograma**
 
 [Cronograma vecnam](https://github.com/juliarro21/VECNAM/files/9454529/Cronograma.vecnam.pdf)
+
+
 [cronograma appuestas](https://github.com/juliarro21/VECNAM/files/9457458/cronograma.appuestas.pdf)
