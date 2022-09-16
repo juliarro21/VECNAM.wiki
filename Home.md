@@ -2,4 +2,6 @@ El objetivo de este proyecto es el desarrollo de una aplicación web de apuestas
 
 
 Desarrollador: Juliana Arandia Rojas 
+
+___
 Universidad Central
