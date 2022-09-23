@@ -1,3 +1,5 @@
+## Información general
+
 | Campo| Información|
 | -----| ---- |
 | Autor | Juliana Arandia- 22/09/2022 |
@@ -10,3 +12,22 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockupmedicos]([https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png)|](https://user-images.githubusercontent.com/54365595/158921344-39c5005c-25cd-43b2-9d46-83deea3a56ba.png%29%7C)
+
+
+
+## Flujo
+
+| Actor | Usuario|
+| -----| ---- |
+| 1. Registrar los datos de entrada |  |
+| 2. Hacer click sobre botón "Iniciar sesión"| 3. Validar que los datos no estén vacíos  |
+| | 4. Visualizar mensaje de autenticación exitosa|
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+| 1. Los datos estan erroneos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Datos incorrectos"|
+|  | 3.3. Volver a la pantalla de inicio de sesión|
