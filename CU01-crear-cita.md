@@ -19,9 +19,9 @@
 
 | Actor | Usuario|
 | -----| ---- |
-| 1. Registrar los datos de entrada |  |
-| 2. Hacer click sobre botón "Iniciar sesión"| 3. Validar que los datos no estén vacíos  |
-| | 4. Visualizar mensaje de autenticación exitosa|
+| 1. Mostrar menú de inicio de sesión |  |2. Registrar los datos de entrada
+| 2. Validar que los datos no estén vacíos | 3. Hacer click sobre botón "Iniciar sesión"  |
+| | 4. Generar mensaje de autenticación exitosa|  5. Visualizar mensaje de autenticacion exitosa |
 
 
 ## Excepciones
