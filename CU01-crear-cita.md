@@ -29,6 +29,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1. Los datos estan erroneos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos incorrectos"|
-|  | 3.3. Volver a la pantalla de inicio de sesión|
+| 1. Los datos estan erroneos | 1.1. No almaceno  |
+|  | 1.2. Mensaje en pantalla "Datos incorrectos"|
+|  | 1.3. Volver a la pantalla de inicio de sesión|
