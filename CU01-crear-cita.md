@@ -29,5 +29,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1. Los datos están erróneos | 1.1.Mensaje en pantalla " datos errones de contraseña o usuario"  |
+| 1. Los datos están erróneos | 1.1.Mensaje en pantalla " datos erroneos de contraseña o usuario"  |
 |  | 1.2. Volver a pantalla para ingresar datos nuevamente"|
