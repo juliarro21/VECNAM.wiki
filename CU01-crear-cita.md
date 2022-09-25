@@ -19,9 +19,9 @@
 
 | Actor | Usuario|
 | -----| ---- |
-| 1. Mostrar menú de inicio de sesión |  |2. Registrar los datos de entrada
-| 2. Validar que los datos no estén vacíos | 3. Hacer click sobre botón "Iniciar sesión"  |
-| 4. Generar mensaje de autenticación exitosa | 5. Visualizar mensaje de autenticación exitosa  |
+| 1. Registrar los datos de entrada|  |2. Validar que los datos no estén vacíos
+| 3. Hacer click sobre botón "Iniciar sesión" | 4. Persistir la información y devolver mensaje de autenticación exitosa  |
+| 5. Visualizar mensaje de autenticación exitosa | 6. Generar mensaje de autenticación exitosa  |
 
 
 
@@ -29,6 +29,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1. Los datos estan erroneos | 1.1. No almaceno  |
-|  | 1.2. Mensaje en pantalla "Datos incorrectos"|
-|  | 1.3. Volver a la pantalla de inicio de sesión|
+| 1. Los datos están erróneos | 1.1.Mensaje en pantalla " datos errones de contraseña o usuario"  |
+|  | 1.2. Volver a pantalla para ingresar datos nuevamente"|
