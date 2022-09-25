@@ -19,7 +19,7 @@
 
 | Actor | Usuario|
 | -----| ---- |
-| 1. Registrar los datos necesarios para creación de perfil en la aplicación|  |2. Validar que sea mayor de edad
+| 1. Registrar los datos necesarios para creación de perfil en la aplicación| 2. Validar que sea mayor de edad |
 | 3. Hacer click sobre botón "Registrarme | 4. Validar que los datos no estén vacíos  |
 | 5. Visualizar mensaje de creación de perfil exitosa | 6. Persistir la información y devolver mensaje de creación exitosa   |
 
