@@ -18,7 +18,7 @@
 
 | Actor | Usuario|
 | -----| ---- |
-| 1. Visualizar tablero apuestas|  |2. Mostrar eventos deportivos disponibles para inscribir apuestas
+| 1. Visualizar tablero apuestas| 2. Mostrar eventos deportivos disponibles para inscribir apuestas
 | 3. Seleccionar evento futbolístico| 4. Validar que la apuesta se inscriba antes de que inicie el evento futbolístico y que tenga saldo en monedero digital" |
 | 5. Dar click en botón de registrar apuesta| 6. Mostrar mensaje donde se pida confirmación de inscripción por medio de un "ok"  |
 | 7. Verificar mensaje de confirmación de registro de la apuesta y seleccionarlo | 8. Registrar apuesta en perfil  |
