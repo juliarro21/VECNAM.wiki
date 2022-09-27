@@ -16,4 +16,7 @@ ___
 Análisis
 
 [Requerimientos funcionales](https://github.com/juliarro21/VECNAM/wiki/2.1.-Requerimientos-funcionales)
+___
+
+[Listado casos de uso](https://github.com/juliarro21/VECNAM/wiki/2.2.-Listado-de-casos-de-uso)
 
