@@ -4,7 +4,7 @@ Planeación
 
 ___
 
-[Acta de inicio]https://github.com/juliarro21/VECNAM/wiki/1.2.-Acta-de-inicio
+[Acta de inicio][Acta de inicio](https://github.com/juliarro21/VECNAM/wiki/1.2.-Acta-de-inicio)
 
 
 ___
