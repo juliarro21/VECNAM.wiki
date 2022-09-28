@@ -9,7 +9,7 @@ ___
 
 ___
 
-[Cronograma](https://github.com/juliarro21/VECNAM/wiki/_new)
+[Cronograma](https://github.com/juliarro21/VECNAM/wiki/1.3.-Cronograma)
 
 ___
 
