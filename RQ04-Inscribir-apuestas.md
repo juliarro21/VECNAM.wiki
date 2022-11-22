@@ -4,7 +4,7 @@
 | -----| ---- |
 | Autor | Juliana Arandia- 22/09/2022 |
 | Nombre | Inscribir apuestas|
-| Descripción | El jugador podrá seleccionar mediante un botón de registro el evento deportivo por el que desea iniciar apuesta, allí se le pedirá  nombre completo y seleccionar la opción de inscribir y este le botara un mensaje donde confirme el registro de la apuesta. |
+| Descripción | El jugador podrá seleccionar mediante un botón de registro el evento deportivo por el que desea iniciar apuesta, allí se le pedirá  seleccionar el equipo al que le quiere apostar, se le confirmara esto y la tarifa.|
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base   | RQ04|
