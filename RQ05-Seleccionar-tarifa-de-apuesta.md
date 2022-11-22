@@ -4,7 +4,7 @@
 | -----| ---- |
 | Autor | Juliana Arandia- 22/09/2022 |
 | Nombre | Seleccionar tarifa de apuesta|
-| Descripción |El jugador podrá seleccionar la tarifa que esté disponible en el momento que desea apostar, saldrá un listado de tarifas de apuesta y el usuario deberá dar click en registrar tarifa. |
+| Descripción |El jugador podrá seleccionar la tarifa que esté disponible en el momento que desea apostar, y el usuario deberá dar click en apostar. |
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base   | RQ05|
